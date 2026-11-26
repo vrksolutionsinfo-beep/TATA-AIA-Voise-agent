@@ -1,0 +1,18 @@
+# Server requirements for Durga Telugu AI Voice Agent (Linux ARM64, Linux x86-64, Windows)
+# Zero external AI inference APIs. Offline CPU speech recognition, VAD, and female TTS.
+numpy==1.26.4; python_version < "3.13"
+numpy>=2.1.0,<2.3.0; python_version >= "3.13"
+onnxruntime==1.20.1
+faster-whisper==1.1.1
+vosk==0.3.45
+rapidfuzz==3.10.1
+psutil==6.1.1
+tzdata==2025.2
+requests==2.32.5
+av==14.2.0
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+websockets==14.1
+audioop-lts==0.2.1; python_version >= "3.13"
+pytest==8.3.4
+httpx==0.28.1

@@ -1,0 +1,38 @@
+{
+  "KB-31": {
+    "source": "agreed agent requirements",
+    "title": "Busy candidate",
+    "actions": [
+      "callback_requested"
+    ]
+  },
+  "KB-32": {
+    "source": "agreed agent requirements",
+    "title": "Candidate wants to think",
+    "actions": [
+      "thinking"
+    ]
+  },
+  "KB-33": {
+    "source": "agreed agent requirements",
+    "title": "Not interested",
+    "actions": [
+      "not_interested"
+    ]
+  },
+  "KB-34": {
+    "source": "agreed agent requirements",
+    "title": "Opt-out and wrong number",
+    "actions": [
+      "do_not_call",
+      "wrong_number"
+    ]
+  },
+  "KB-35": {
+    "source": "agent requirements",
+    "title": "Unknown or unapproved question",
+    "actions": [
+      "unsupported"
+    ]
+  }
+}

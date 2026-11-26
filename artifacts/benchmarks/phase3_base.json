@@ -1,0 +1,617 @@
+{
+  "metrics": {
+    "wer": 1.2359550561797752,
+    "cer": 1.0232558139534884,
+    "faq": [
+      2,
+      39
+    ],
+    "intent": [
+      4,
+      53
+    ],
+    "extraction": [
+      0,
+      13
+    ],
+    "load_seconds": 0.6043807020000713,
+    "median_stt_seconds": 0.5832299874999762,
+    "rss_mb": 433.344512
+  },
+  "rows": [
+    {
+      "kind": "KB-20",
+      "reference": "కమిషన్ ఎంత",
+      "heard": "۔Kanishan Enda",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.9013241769999922,
+      "noisy": false
+    },
+    {
+      "kind": "KB-22",
+      "reference": "కమిషన్ ఎప్పుడు వస్తుంది",
+      "heard": "کمیشنی اپڑو ہوتு ہوتا ہوتا",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.8945400779999773,
+      "noisy": false
+    },
+    {
+      "kind": "KB-20",
+      "reference": "కమీషన్ రేటు ఎంత ఉంటుంది",
+      "heard": "۔",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.3265756679999186,
+      "noisy": false
+    },
+    {
+      "kind": "KB-21",
+      "reference": "నెల జీతం ఎంత",
+      "heard": "میرا جیتم ایدہ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.2642310609999186,
+      "noisy": true
+    },
+    {
+      "kind": "KB-21",
+      "reference": "ఫిక్స్‌డ్ శాలరీ ఉందా",
+      "heard": "FIX TO SELLERY WONDA",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.717896906999954,
+      "noisy": false
+    },
+    {
+      "kind": "KB-14",
+      "reference": "ట్రైనింగ్ ఇస్తారా",
+      "heard": "Chining Insta R.",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.419864455000038,
+      "noisy": false
+    },
+    {
+      "kind": "KB-14",
+      "reference": "శిక్షణ ఎన్ని రోజులు",
+      "heard": "Sikshana enni rojulu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.2613871350000636,
+      "noisy": false
+    },
+    {
+      "kind": "KB-13",
+      "reference": "లైసెన్స్ అవసరమా",
+      "heard": "LICENS AVOCITAMO",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.5227432059999728,
+      "noisy": false
+    },
+    {
+      "kind": "KB-09",
+      "reference": "ఐ ఆర్ డీ ఏ ఐ అంటే ఏమిటి",
+      "heard": "a to r d a i and a m d",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.3895352580000235,
+      "noisy": true
+    },
+    {
+      "kind": "KB-19",
+      "reference": "టార్గెట్ ఎంత",
+      "heard": "Torghit & da",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.7851804169999923,
+      "noisy": false
+    },
+    {
+      "kind": "KB-18",
+      "reference": "ప్రమోషన్ ఎలా వస్తుంది",
+      "heard": "Pramachan elavastundi",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6050131929999907,
+      "noisy": false
+    },
+    {
+      "kind": "KB-25",
+      "reference": "క్యాష్ రివార్డ్స్ ఇస్తారా",
+      "heard": "Kya shli waltz ishtar a",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5561954970000897,
+      "noisy": false
+    },
+    {
+      "kind": "KB-15",
+      "reference": "అర్హతలు ఏంటి",
+      "heard": "Aarha Thalu Yanti",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.540022242999953,
+      "noisy": false
+    },
+    {
+      "kind": "KB-15",
+      "reference": "డిగ్రీ తప్పనిసరా",
+      "heard": "Degree Sapa Nishara",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6692326999999523,
+      "noisy": true
+    },
+    {
+      "kind": "KB-04",
+      "reference": "నేను ఉద్యోగం చేస్తున్నాను",
+      "heard": "Nena ho diyogam chest na no",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5446116110000503,
+      "noisy": false
+    },
+    {
+      "kind": "KB-04",
+      "reference": "జాబ్ చేస్తూనే చేయవచ్చా",
+      "heard": "۔ ۔ ۔ ۔ ۔ ۔ ۔ ۔ ۔ ۔",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.7499976609999521,
+      "noisy": false
+    },
+    {
+      "kind": "KB-05",
+      "reference": "టీమ్ లీడర్ పని ఏంటి",
+      "heard": "Team Leader Pani",
+      "reliable": false,
+      "correct": true,
+      "seconds": 0.649718374000031,
+      "noisy": false
+    },
+    {
+      "kind": "KB-28",
+      "reference": "ఇంటి నుంచే పని చేయవచ్చా",
+      "heard": "இண்ணின் சிப் பணி செய்வா",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.5823653069999182,
+      "noisy": false
+    },
+    {
+      "kind": "KB-17",
+      "reference": "డబ్బు కట్టాలా",
+      "heard": "...double-cutthala...",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5601417730000549,
+      "noisy": true
+    },
+    {
+      "kind": "KB-16",
+      "reference": "నాకు ఇన్సూరెన్స్ అనుభవం లేదు",
+      "heard": "Nako, Insurance, Anubham Leidu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5465542199999618,
+      "noisy": false
+    },
+    {
+      "kind": "KB-29",
+      "reference": "ఇది నిజమా",
+      "heard": "Idin ni sama",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.562492298000052,
+      "noisy": false
+    },
+    {
+      "kind": "KB-30",
+      "reference": "నా వివరాలు ఎందుకు",
+      "heard": "நா விவரால یென்று...",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5768554779999704,
+      "noisy": false
+    },
+    {
+      "kind": "KB-27",
+      "reference": "టీమ్ సపోర్ట్ ఉంటుందా",
+      "heard": "",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.4940134280000166,
+      "noisy": false
+    },
+    {
+      "kind": "KB-11",
+      "reference": "ఎలా చేరాలి",
+      "heard": "ھلہ چیرہ لی",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5733946710000737,
+      "noisy": true
+    },
+    {
+      "kind": "KB-11",
+      "reference": "జాయినింగ్ ప్రాసెస్ ఏంటి",
+      "heard": "Jining Process Kenti",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5592806219999602,
+      "noisy": false
+    },
+    {
+      "kind": "KB-01",
+      "reference": "మీరు ఎవరు",
+      "heard": "میரு یவரு",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5101216470000054,
+      "noisy": false
+    },
+    {
+      "kind": "KB-36",
+      "reference": "మీరు మనిషా",
+      "heard": "میரு மனிشா",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5273230880000028,
+      "noisy": false
+    },
+    {
+      "kind": "KB-26",
+      "reference": "కస్టమర్లు ఎక్కడ దొరుకుతారు",
+      "heard": "கastمر لو எカ na Dharukutaru",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5745466810000153,
+      "noisy": false
+    },
+    {
+      "kind": "KB-07",
+      "reference": "రోజుకు ఎన్ని గంటలు",
+      "heard": "Rojo Kuhi nmikantalamu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5489092100000335,
+      "noisy": true
+    },
+    {
+      "kind": "KB-24",
+      "reference": "ఫాస్ట్ ట్రాక్ ప్రమోషన్ అంటే ఏంటి",
+      "heard": "1st truck Promotion Aunty Aunty",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5410781410000709,
+      "noisy": false
+    },
+    {
+      "kind": "KB-06",
+      "reference": "పీ టీ ఈ మోడల్ అంటే ఏంటి",
+      "heard": "PTE Model Anteen T",
+      "reliable": false,
+      "correct": true,
+      "seconds": 0.5200694599999451,
+      "noisy": false
+    },
+    {
+      "kind": "KB-08",
+      "reference": "లైఫ్ ఇన్సూరెన్స్ అంటే ఏమిటి",
+      "heard": "LAST INSURANTS UNTAI AMIDI",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6430264839999609,
+      "noisy": false
+    },
+    {
+      "kind": "KB-10",
+      "reference": "ఏ ప్లాన్లు ఉన్నాయి",
+      "heard": "۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.5840946680000343,
+      "noisy": false
+    },
+    {
+      "kind": "KB-12",
+      "reference": "ఎన్ని రోజుల్లో జాయిన్ అవ్వచ్చు",
+      "heard": "Yen Mi Rojo Lo join our Choo.",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5809188709999944,
+      "noisy": true
+    },
+    {
+      "kind": "KB-23",
+      "reference": "మంత్లీ ఎడ్జ్ అంటే ఏమిటి",
+      "heard": "muntili edge anti emiti",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5429892770000606,
+      "noisy": false
+    },
+    {
+      "kind": "KB-03",
+      "reference": "ఎలాంటి అవకాశాలు ఉన్నాయి",
+      "heard": "எல்லாنت் அவகa சாலு உண்ணை",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7077466590000085,
+      "noisy": false
+    },
+    {
+      "kind": "choice",
+      "reference": "చెప్పండి",
+      "heard": "Chappandi",
+      "reliable": true,
+      "correct": true,
+      "seconds": 0.5925245990000576,
+      "noisy": false
+    },
+    {
+      "kind": "choice",
+      "reference": "అవునండి",
+      "heard": "Aawwnaandi",
+      "reliable": false,
+      "correct": true,
+      "seconds": 0.5423685339999338,
+      "noisy": false
+    },
+    {
+      "kind": "consent_yes",
+      "reference": "తీసుకోవచ్చు",
+      "heard": "Piss gochua",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5654551410000295,
+      "noisy": true
+    },
+    {
+      "kind": "consent_yes",
+      "reference": "అంగీకరిస్తున్నాను",
+      "heard": "Angi karistunano",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5385623849999774,
+      "noisy": false
+    },
+    {
+      "kind": "consent_no",
+      "reference": "వద్దు",
+      "heard": "Vadu",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.5358310210000354,
+      "noisy": false
+    },
+    {
+      "kind": "consent_no",
+      "reference": "వద్దండి",
+      "heard": "Vathandhi",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5009395020000511,
+      "noisy": false
+    },
+    {
+      "kind": "not_interested",
+      "reference": "నాకు ఆసక్తి లేదు",
+      "heard": "ھا کو آسا تھی لیدو",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5565018390000205,
+      "noisy": false
+    },
+    {
+      "kind": "not_interested",
+      "reference": "నేను చేయను",
+      "heard": "Ni na ti no",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5179998610000212,
+      "noisy": true
+    },
+    {
+      "kind": "do_not_call",
+      "reference": "మళ్ళీ కాల్ చేయకండి",
+      "heard": "Malli call sheykandi",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5672065830000292,
+      "noisy": false
+    },
+    {
+      "kind": "do_not_call",
+      "reference": "మళ్లీ సంప్రదించకండి",
+      "heard": "まいに さんづ きん し くん きん し く",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6347017539999342,
+      "noisy": false
+    },
+    {
+      "kind": "wrong_number",
+      "reference": "రాంగ్ నంబర్",
+      "heard": "RANG NUMBER",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6290130410000074,
+      "noisy": false
+    },
+    {
+      "kind": "busy",
+      "reference": "ఇప్పుడు టైమ్ లేదు",
+      "heard": "...i apprudu timelaiyudu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6237260850000439,
+      "noisy": false
+    },
+    {
+      "kind": "busy",
+      "reference": "తర్వాత కాల్ చేయండి",
+      "heard": "Sarvata call Chai Indian",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5979822500000864,
+      "noisy": true
+    },
+    {
+      "kind": "thinking",
+      "reference": "ఆలోచించి చెబుతాను",
+      "heard": "aalichin chichabthanu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5960560689999284,
+      "noisy": false
+    },
+    {
+      "kind": "full_name",
+      "reference": "సునీత",
+      "heard": "Surnida",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5189767110000503,
+      "noisy": false
+    },
+    {
+      "kind": "full_name",
+      "reference": "రమ్య",
+      "heard": "Rambiya",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6174305060000052,
+      "noisy": false
+    },
+    {
+      "kind": "full_name",
+      "reference": "శ్రీనివాస్",
+      "heard": "3.",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6536795700000084,
+      "noisy": false
+    },
+    {
+      "kind": "city",
+      "reference": "హైదరాబాద్",
+      "heard": "hai drabat",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5712611989999914,
+      "noisy": true
+    },
+    {
+      "kind": "city",
+      "reference": "విశాఖపట్నం",
+      "heard": "வیسا تپک نم",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5459734270000354,
+      "noisy": false
+    },
+    {
+      "kind": "city",
+      "reference": "వరంగల్",
+      "heard": "Varyngal",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5324051730000292,
+      "noisy": false
+    },
+    {
+      "kind": "city",
+      "reference": "గుంటూరు",
+      "heard": "Gunturu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6146362100000715,
+      "noisy": false
+    },
+    {
+      "kind": "educational_qualification",
+      "reference": "డిగ్రీ",
+      "heard": "DIGI",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5088979790000394,
+      "noisy": false
+    },
+    {
+      "kind": "educational_qualification",
+      "reference": "ఇంటర్",
+      "heard": "In turn",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5141331919999175,
+      "noisy": true
+    },
+    {
+      "kind": "current_occupation",
+      "reference": "ఉపాధ్యాయురాలిని",
+      "heard": "おぴありあいられに",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6121418599999515,
+      "noisy": false
+    },
+    {
+      "kind": "preferred_callback_time",
+      "reference": "రేపు ఉదయం పది గంటలకు",
+      "heard": "Rai pu uudhe mpadi kantalaku",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5946739360000493,
+      "noisy": false
+    },
+    {
+      "kind": "preferred_callback_time",
+      "reference": "రేపు సాయంత్రం ఆరు గంటలకు",
+      "heard": "RAPUS SINDRAM R GANTA LIKU",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6066437019999285,
+      "noisy": false
+    },
+    {
+      "kind": "mobile_number",
+      "reference": "తొమ్మిది ఎనిమిది ఏడు ఆరు ఐదు నాలుగు మూడు రెండు ఒకటి రెండు",
+      "heard": "தொمیதی, یனمیதی, ییڈی�",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7254360439999346,
+      "noisy": false
+    },
+    {
+      "kind": "KB-17",
+      "reference": "ఫీజు ఎంతండీ",
+      "heard": "Shenzhu Anthony",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6506695980000359,
+      "noisy": true
+    },
+    {
+      "kind": "KB-07",
+      "reference": "రోజుకి ఎన్ని గంటలు చేయాలె",
+      "heard": "Rojo ki enni gantali chayali",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6202989099999741,
+      "noisy": false
+    },
+    {
+      "kind": "KB-28",
+      "reference": "ఇంటి కాడి నుంచి పని చేయొచ్చా",
+      "heard": "இண்டு கடினும் சி பனி செய",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.6714560420000453,
+      "noisy": false
+    }
+  ]
+}

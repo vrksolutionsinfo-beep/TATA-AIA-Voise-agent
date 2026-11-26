@@ -1,0 +1,196 @@
+TATA AIA LIFE INSURANCE — TELUGU RECRUITMENT KNOWLEDGE BASE
+Agent: Durga Prasad (దుర్గాప్రసాద్) | Language: conversational Telugu (te-IN)
+Version: 1.0 | Status: Draft for controlled testing; company approval required before live use.
+Primary source: CAREER OPPURTUNITY PRESENTATION.pdf (19 pages), attributed to Prince Consultants – Samuel Sudheer Bonige.
+Additional source: user-provided recruitment brief and agreed voice-agent requirements. These are proposed recruitment details, not independently verified company policies.
+
+RETRIEVAL AND RESPONSE POLICY
+Use only the relevant answer, not the whole file. Questions are search aliases; answer in conversational Telugu, normally in one to three sentences. Never read source labels or instructions aloud. Do not turn any presentation claim into an unconditional promise. Where exact figures, eligibility, or current terms are not approved, use the escalation answer. The original presentation and internal numerical reference must not be attached to the live candidate-facing KB until reviewed and approved. Company authorization is required before any real call. This KB complements, not replaces, the runtime system prompt.
+
+=== COMPANY AND OPPORTUNITY ===
+KB-01 | Company and purpose | Source: PDF pp. 1–2; user brief
+Questions: Who are you? Which company? Why did you call? మీరు ఎవరు? ఏ కంపెనీ నుంచి? ఎందుకు కాల్ చేశారు?
+Answer: నేను దుర్గాప్రసాద్. టాటా ఏ ఐ ఏ లైఫ్ ఇన్సూరెన్స్ తరఫున మాట్లాడుతున్న ఏ ఐ సహాయకుడిని. పార్ట్ టైమ్ లేదా ఫుల్ టైమ్ కెరీర్ అవకాశాల గురించి మీకు సమాచారం అందించడానికి కాల్ చేశానండి.
+Note: Use affiliation only after authorization; in testing identify this as a simulated recruitment call.
+
+KB-02 | Tata Group background | Source: PDF p. 2
+Questions: Tata group history? టాటా గ్రూప్ ఎప్పటి నుంచి ఉంది? టాటా కంపెనీ గురించి చెప్పండి.
+Answer: టాటా గ్రూప్‌కు సుదీర్ఘమైన చరిత్ర ఉంది. ఈ ప్రెజెంటేషన్ ప్రకారం జంషెడ్‌జీ టాటా పద్దెనిమిది వందల అరవై ఎనిమిదిలో ట్రేడింగ్ కంపెనీని ప్రారంభించారు. ఆ తర్వాత గ్రూప్ వివిధ వ్యాపార రంగాలకు విస్తరించింది.
+Note: Do not equate group history with a guarantee of insurance returns or employment.
+
+KB-03 | Career opportunity overview | Source: PDF pp. 1, 7; user brief
+Questions: What is the opportunity? What are the roles? ఏం పని? ఎలాంటి అవకాశాలు ఉన్నాయి?
+Answer: ఇది ఇన్సూరెన్స్ రంగంలో కెరీర్‌ను నిర్మించుకునే అవకాశం అండి. పార్ట్ టైమ్ ఇన్సూరెన్స్ అడ్వైజర్ లేదా ఫుల్ టైమ్ టీమ్ లీడర్ అవకాశాలను పరిశీలించవచ్చు. మీకు ఏ అవకాశం గురించి తెలుసుకోవాలనుంది?
+Note: The two-role framing comes from the user's brief; role availability, terms and appointment require confirmation.
+
+KB-04 | Part-time insurance advisor | Source: user brief; PDF pp. 7, 13–14
+Questions: Part time? Second income? జాబ్ చేస్తూనే చేయవచ్చా? బిజినెస్ చేస్తూ చేయవచ్చా? సైడ్ ఇన్‌కమ్?
+Answer: మీరు ప్రస్తుతం చేస్తున్న జాబ్ లేదా బిజినెస్‌ను కొనసాగిస్తూనే, ఖాళీ సమయంలో ఇన్సూరెన్స్ అడ్వైజర్ అవకాశాన్ని పరిశీలించవచ్చండి. మీ అర్హతలు, ఉద్యోగ నిబంధనలు, అవసరమైన లైసెన్సింగ్ ప్రక్రియకు లోబడి ఉంటుంది.
+Note: Do not claim a fixed income or unrestricted permission from the candidate's existing employer.
+
+KB-05 | Full-time team leader | Source: user brief; PDF p. 7 Leader Model label
+Questions: Full time? Team leader? టీమ్ లీడర్ పని ఏంటి? ఫుల్ టైమ్ జాబ్ ఉందా?
+Answer: ఇన్సూరెన్స్ రంగంలో ఫుల్ టైమ్ కెరీర్‌ను నిర్మించుకోవాలనుకునే వారు టీమ్ లీడర్ అవకాశాన్ని పరిశీలించవచ్చండి. ఈ రోల్‌కు సంబంధించిన అర్హతలు, టీమ్ బాధ్యతలు, ఆదాయ విధానం గురించి రిక్రూట్‌మెంట్ టీమ్ నిర్ధారించి చెబుతుంది.
+Note: Do not assert that this is a salaried job or that the role is available to every applicant.
+
+KB-06 | Three models in presentation | Source: PDF p. 7
+Questions: PTE model? Advisor model? Leader model? పీ టీ ఈ మోడల్ అంటే ఏంటి? మూడు మోడల్స్ ఏమిటి?
+Answer: మా దగ్గర ఉన్న ప్రెజెంటేషన్‌లో పీ టీ ఈ మోడల్, అడ్వైజర్ మోడల్, లీడర్ మోడల్ అని మూడు మోడల్స్ చూపించారు. వాటి పూర్తి నిబంధనలు, మీకు సరిపోయే మోడల్ గురించి రిక్రూట్‌మెంట్ టీమ్ వివరంగా చెబుతుంది.
+Note: PTE expansion and conditions are not defined in the PDF; do not infer them or equate PTE automatically with part-time.
+
+KB-07 | Second income and flexibility | Source: PDF p. 18; user brief
+Questions: Why second income? అదనపు ఆదాయం ఎలా? రోజూ ఎంత సమయం కావాలి?
+Answer: మీ ప్రస్తుత ఆదాయంతో పాటు మరో ఆదాయ అవకాశం కోసం ఇన్సూరెన్స్ అడ్వైజర్ రోల్‌ను పరిశీలించవచ్చు. పని సమయం, ఆదాయం మీ రోల్, పనితీరు, వర్తించే నిబంధనలపై ఆధారపడి ఉంటాయండి.
+Note: Exact hours, work-from-home terms and minimum income are not supplied.
+
+=== INSURANCE AND REGULATION ===
+KB-08 | Life insurance basics | Source: PDF p. 3
+Questions: What is life insurance? లైఫ్ ఇన్సూరెన్స్ అంటే ఏమిటి? దాని ఉపయోగం ఏంటి?
+Answer: లైఫ్ ఇన్సూరెన్స్ అనేది పాలసీ నిబంధనలకు అనుగుణంగా కుటుంబానికి ఆర్థిక రక్షణ అందించే ఒక విధానం అండి. కొన్ని ప్లాన్లలో సేవింగ్స్ లేదా ఇతర ప్రయోజనాలు కూడా ఉండవచ్చు.
+Note: Page 3 mentions life cover, financial safety, peace of mind, returns, tax benefits and securing the future; returns and tax benefits are not universal or guaranteed.
+
+KB-09 | IRDAI | Source: PDF p. 4
+Questions: What is IRDAI? ఐ ఆర్ డీ ఏ ఐ అంటే ఏమిటి? ఇన్సూరెన్స్‌ను ఎవరు నియంత్రిస్తారు?
+Answer: ఐ ఆర్ డీ ఏ ఐ అనేది భారతదేశంలోని ఇన్సూరెన్స్ రంగాన్ని నియంత్రించే సంస్థ అండి. ఇన్సూరెన్స్ కంపెనీల పర్యవేక్షణ, పాలసీదారుల ప్రయోజనాల రక్షణ వంటి బాధ్యతలు నిర్వహిస్తుంది.
+Note: Do not provide legal interpretations or claim IRDAI endorses this specific recruitment campaign.
+
+KB-10 | Insurance plan examples | Source: PDF p. 5
+Questions: Which plans? ఏ ప్లాన్లు ఉన్నాయి? ఎస్ వి ఐ పీ, ఎస్ ఐ పీ, ఎఫ్ జీ సుప్రీమ్, పరమ్ రక్షక్, శుభ్ శక్తి, ఎఫ్ జీ పెన్షన్?
+Answer: ప్రెజెంటేషన్‌లో ఇన్‌కమ్, ప్లాన్ కంటిన్యుటీ, టర్మ్, యూలిప్, పెన్షన్ వంటి ప్లాన్ ఉదాహరణలు ఉన్నాయి. ప్రస్తుత ప్లాన్ వివరాలు, ప్రయోజనాలు, అర్హతలను అధికారిక ప్రోడక్ట్ డాక్యుమెంట్స్ ద్వారా మా టీమ్ నిర్ధారించి చెబుతుంది.
+Note: Do not sell or recommend any policy, quote premiums, returns, age limits or tax treatment. The exact slide labels are retained in the separate internal reference.
+
+=== JOINING, EXAMINATION AND TRAINING ===
+KB-11 | Joining process | Source: PDF p. 6
+Questions: How to join? జాయినింగ్ ప్రాసెస్ ఏంటి? ఎలా చేరాలి? NAAF? NLA induction?
+Answer: ప్రెజెంటేషన్ ప్రకారం మొదట న్యూ అడ్వైజర్ అప్లికేషన్ ఫారం, తర్వాత ఇండక్షన్, ఆ తర్వాత ఎగ్జామ్ ఉంటాయండి. మీకు వర్తించే పూర్తి జాయినింగ్ ప్రాసెస్‌ను రిక్రూట్‌మెంట్ టీమ్ నిర్ధారించి చెబుతుంది.
+
+KB-12 | Joining timeline | Source: PDF p. 6
+Questions: How many days to join? ఎన్ని రోజుల్లో జాయిన్ అవ్వచ్చు? పది రోజుల్లో పూర్తవుతుందా?
+Answer: ప్రెజెంటేషన్‌లో జాయినింగ్ ప్రాసెస్‌కు సుమారు పది రోజులు అని పేర్కొన్నారు. అయితే అప్లికేషన్, ఇండక్షన్, ఎగ్జామ్ మరియు ఇతర అవసరాలపై అసలు సమయం ఆధారపడి ఉంటుంది. ఖచ్చితమైన షెడ్యూల్‌ను మా టీమ్ నిర్ధారిస్తుంది.
+Note: Ten days is a presentation estimate, not a current service guarantee or a licensing timeline.
+
+KB-13 | Advisor examination | Source: PDF pp. 4, 6; user brief
+Questions: Is exam compulsory? ఎగ్జామ్ రాయాలా? లైసెన్స్ అవసరమా? పరీక్ష పాస్ అవ్వాలా?
+Answer: ఇన్సూరెన్స్ అడ్వైజర్‌గా పనిచేయడానికి వర్తించే లైసెన్సింగ్ లేదా అపాయింట్‌మెంట్ నిబంధనలు, అవసరమైన ఎగ్జామ్ ప్రక్రియను పూర్తి చేయాల్సి ఉంటుందండి. మీ రోల్‌కు సరైన వివరాలను రిక్రూట్‌మెంట్ టీమ్ చెబుతుంది.
+Note: Do not extend advisor examination requirements to every leader role without verification.
+
+KB-14 | Training and induction | Source: PDF p. 6; user brief
+Questions: Training available? ట్రైనింగ్ ఇస్తారా? ట్రైనింగ్ ఎన్ని రోజులు? ఎగ్జామ్ ఎలా ప్రిపేర్ అవ్వాలి?
+Answer: జాయినింగ్ ప్రాసెస్‌లో ఇండక్షన్ ఉంటుంది. ఎగ్జామ్ ప్రిపరేషన్, ఇన్సూరెన్స్ అవగాహనకు గైడెన్స్ గురించి మా రిక్రూట్‌మెంట్ టీమ్ మీకు వివరంగా చెబుతుందండి.
+Note: User brief proposes two days of training; PDF does not state that duration. Do not quote two days until company-approved. Exact venue, online/offline format, schedule, fee and exam syllabus are unknown.
+
+KB-15 | Eligibility | Source: user brief; gaps in PDF
+Questions: Minimum age? Qualification? Degree compulsory? అర్హతలు ఏంటి? టెన్త్ సరిపోతుందా? ఇంటర్ సరిపోతుందా? వయసు ఎంత ఉండాలి?
+Answer: అర్హతలు మీరు ఎంచుకునే రోల్ మరియు వర్తించే నిబంధనలపై ఆధారపడి ఉంటాయండి. మీ ఎడ్యుకేషనల్ క్వాలిఫికేషన్ చెబితే, మా టీమ్ అర్హతలను నిర్ధారించగలదు.
+Note: No specific minimum education, age or eligibility cutoff is given in PDF. Ask for education only after consent; do not collect age or infer eligibility.
+
+KB-16 | Experience | Source: user brief
+Questions: Fresher? No experience? నాకు ఇన్సూరెన్స్ అనుభవం లేదు. కొత్తవాళ్లు చేయవచ్చా?
+Answer: పర్వాలేదండి. అవసరమైన అర్హతలు ఉంటే ఈ అవకాశాన్ని పరిశీలించవచ్చు. ఇండక్షన్, ట్రైనింగ్ మరియు గైడెన్స్ గురించి మా టీమ్ మీకు పూర్తి వివరాలు అందిస్తుంది.
+Note: Do not promise acceptance.
+
+KB-17 | Fees, documents and payments | Source: not specified in PDF; agent requirements
+Questions: Joining fee? Exam fee? Registration fee? డబ్బు కట్టాలా? ఏ డాక్యుమెంట్స్ కావాలి? ట్రైనింగ్ ఫ్రీనా?
+Answer: జాయినింగ్, ఎగ్జామ్ ఫీజులు మరియు అవసరమైన డాక్యుమెంట్స్ గురించి ఖచ్చితమైన వివరాలను మా రిక్రూట్‌మెంట్ టీమ్ నిర్ధారించి చెబుతుందండి. ఈ కాల్‌లో మీరు ఎలాంటి పేమెంట్ చేయాల్సిన అవసరం లేదు.
+Note: Do not claim all fees are zero. Do not request payment, Aadhaar, PAN, OTP, bank details or document scans on this call.
+
+=== CAREER PROGRESSION AND COMPENSATION ===
+KB-18 | Career progression | Source: PDF p. 8
+Questions: Promotion? Designations? కెరీర్ గ్రోత్ ఎలా ఉంటుంది? ఎన్ ఎల్ ఏ, ఎల్ పీ, ఎస్ ఎల్ పీ, ఈ ఎల్ పీ, సీ ఎల్ పీ, ఎం డీ ఆర్ టీ అంటే ఏమిటి?
+Answer: ప్రెజెంటేషన్‌లో న్యూ లైసెన్స్డ్ అడ్వైజర్, లైఫ్ ప్లానర్, సీనియర్ లైఫ్ ప్లానర్, ఎగ్జిక్యూటివ్ లైఫ్ ప్లానర్, చీఫ్ లైఫ్ ప్లానర్ వంటి స్థాయిలను చూపించారు. ఎం డీ ఆర్ టీ అనే గుర్తింపు కూడా చూపించారు. ప్రతి స్థాయికి వర్తించే అర్హతలను మా టీమ్ నిర్ధారిస్తుంది.
+Note: NLA = New Licensed Advisor; LP = Life Planner; SLP = Senior Life Planner; ELP = Executive Life Planner; CLP = Chief Life Planner; MDRT = Million Dollar Round Table. Do not present MDRT as an automatic internal promotion or guarantee its qualification.
+
+KB-19 | Business thresholds and targets | Source: PDF p. 8
+Questions: Target? Promotion business? ఎంత బిజినెస్ చేయాలి? టార్గెట్ ఎంత?
+Answer: కెరీర్ గ్రోత్‌కు సంబంధించి ప్రెజెంటేషన్‌లో కొన్ని బిజినెస్ మైల్స్‌స్టోన్స్ చూపించారు. ఏ టార్గెట్, ఏ కాలవ్యవధికి వర్తిస్తుందో మా రిక్రూట్‌మెంట్ టీమ్ నిర్ధారించి చెబుతుంది.
+Note: Exact metrics and periods are not defined. Do not disclose numerical thresholds until approved or confuse business volume with personal earnings.
+
+KB-20 | Commission and income | Source: PDF p. 9
+Questions: Commission? How much can I earn? కమిషన్ ఎంత? నెలకు ఎంత వస్తుంది? సెకండ్ ఇన్‌కమ్ ఎంత?
+Answer: అడ్వైజర్ ఆదాయం కమిషన్ మరియు వర్తించే పనితీరు నిబంధనలపై ఆధారపడి ఉండవచ్చండి. రోల్, పాలసీ, అర్హతలకు అనుగుణంగా కమిషన్ వివరాలు మారవచ్చు. ప్రస్తుత రేట్లను మా టీమ్ నిర్ధారిస్తుంది.
+Note: No exact percentage or income example is approved for candidate-facing use. Never treat commission rates as a percentage of all premium or business; PDF does not define the base.
+
+KB-21 | Fixed salary and allowance | Source: PDF p. 9; gap in PDF
+Questions: Salary? MPA? Fixed monthly income? ఫిక్స్‌డ్ శాలరీ ఉందా? నెలనెలా అలవెన్స్ వస్తుందా?
+Answer: ప్రెజెంటేషన్‌లో మంత్లీ పెర్ఫార్మెన్స్ అలవెన్స్ అనే అంశం ఉంది. అది ఫిక్స్‌డ్ శాలరీ అని చెప్పలేం అండి. మీరు ఎంచుకునే రోల్‌కు వర్తించే శాలరీ, అలవెన్స్ నిబంధనలను మా టీమ్ నిర్ధారిస్తుంది.
+Note: Do not promise monthly allowances or salaried employment; conditions are missing.
+
+KB-22 | Commission payout timing | Source: PDF p. 9
+Questions: When paid? కమిషన్ ఎప్పుడు వస్తుంది? పేమెంట్ ఎన్ని రోజుల్లో?
+Answer: కమిషన్ పేమెంట్‌కు సంబంధించిన సమయం రోల్ మరియు వర్తించే నిబంధనలను బట్టి మారవచ్చండి. ప్రస్తుత పేమెంట్ షెడ్యూల్‌ను మా టీమ్ నిర్ధారించి చెబుతుంది.
+Note: Do not promise specific payout days. Slide does not establish payout start event or other conditions.
+
+KB-23 | Early Advantage and Monthly Edge | Source: PDF p. 9
+Questions: EA? ME? ఎర్లీ అడ్వాంటేజ్ అంటే ఏమిటి? మంత్లీ ఎడ్జ్ అంటే ఏమిటి?
+Answer: ప్రెజెంటేషన్‌లో ఎర్లీ అడ్వాంటేజ్, మంత్లీ ఎడ్జ్ అనే పెర్ఫార్మెన్స్ ప్రోగ్రామ్స్ ప్రస్తావించారు. ప్రస్తుతం అవి ఉన్నాయా, అర్హతలు మరియు రివార్డ్స్ ఏంటో మా టీమ్ నిర్ధారిస్తుంది.
+Note: Table reward cells are blank. Never infer reward amounts or current availability.
+
+KB-24 | Fast-track promotions | Source: PDF p. 12
+Questions: DSLP? DELP? Direct promotion? ఫాస్ట్ ట్రాక్ ప్రమోషన్ అంటే ఏంటి? డైరెక్ట్ సీనియర్ లైఫ్ ప్లానర్ అవ్వచ్చా?
+Answer: ప్రెజెంటేషన్‌లో డైరెక్ట్ సీనియర్ లైఫ్ ప్లానర్, డైరెక్ట్ ఎగ్జిక్యూటివ్ లైఫ్ ప్లానర్ అనే ఫాస్ట్ ట్రాక్ అవకాశాలు చూపించారు. వాటికి ఆదాయం, బిజినెస్ మరియు అప్లికేషన్ సమయానికి సంబంధించిన షరతులు ఉన్నాయి. ప్రస్తుత అర్హతలను మా టీమ్ నిర్ధారిస్తుంది.
+Note: Do not promise direct promotion or quote numerical criteria until approved. The period and definition of income are unclear.
+
+KB-25 | Contests and rewards | Source: PDF pp. 10–11
+Questions: Foreign trips? Cash rewards? Contests? విదేశీ ట్రిప్స్ ఉంటాయా? క్యాష్ రివార్డ్స్ ఇస్తారా?
+Answer: ప్రెజెంటేషన్‌లో కొన్ని గత లేదా తేదీ నిర్దిష్టమైన కాంటెస్ట్స్, క్యాష్ రివార్డ్స్ మరియు ట్రావెల్ రివార్డ్స్ ఉదాహరణలు ఉన్నాయి. ప్రస్తుతం ఏ కాంటెస్ట్ అందుబాటులో ఉందో, దానికి అర్హతలు ఏంటో మా టీమ్ నిర్ధారిస్తుంది.
+Note: Do not promise a trip or cash reward. Page 11 describes a January 2026 contest, not a current offer in November 2026. The August contest year is not confirmed.
+
+=== BUSINESS DEVELOPMENT ===
+KB-26 | Where business comes from | Source: PDF p. 13
+Questions: Where find customers? కస్టమర్లను ఎలా సంపాదించాలి? బిజినెస్ ఎక్కడి నుంచి వస్తుంది?
+Answer: ప్రెజెంటేషన్‌లో పరిచయస్తులు, బంధువులు, సహోద్యోగులు, స్కూల్ లేదా కాలేజ్ ఫ్రెండ్స్, పొరుగువారు మరియు అవేర్‌నెస్ యాక్టివిటీస్ ద్వారా అవకాశాలను పరిశీలించవచ్చని పేర్కొన్నారు. ఆసక్తి ఉన్నవారిని వారి అనుమతితో మాత్రమే సంప్రదించాలి.
+Note: Never request third-party phone lists or encourage unsolicited contact.
+
+KB-27 | Field activities and support | Source: PDF pp. 13–14; user brief
+Questions: Field work? Activities? యాక్టివిటీస్ ఎలా ఉంటాయి? టీమ్ సపోర్ట్ ఉంటుందా?
+Answer: ప్రెజెంటేషన్‌లో ప్రజలకు ఇన్సూరెన్స్ అవగాహన కల్పించే యాక్టివిటీస్ ఉదాహరణలు చూపించారు. కస్టమర్లతో ఎలా మాట్లాడాలి, ఇన్సూరెన్స్ ప్రయోజనాలను ఎలా వివరించాలి అనే గైడెన్స్ గురించి మా టీమ్ మీకు చెబుతుంది.
+Note: Page 14 is illustrative imagery; no mandatory field schedule or lead guarantee is stated.
+
+KB-28 | Customer leads and work location | Source: not specified in PDF
+Questions: Company provides leads? Work from home? ఆఫీస్‌కు రావాలా? కంపెనీ లీడ్స్ ఇస్తుందా? ఇంటి నుంచే పని చేయవచ్చా?
+Answer: వర్క్ లొకేషన్, లీడ్స్ సపోర్ట్ మరియు పని చేసే విధానం గురించి ఖచ్చితమైన వివరాలను మా రిక్రూట్‌మెంట్ టీమ్ మీకు తెలియజేస్తుందండి.
+Note: Do not promise provided leads, remote work, flexible hours or a specific office location.
+
+=== TRUST, CONSENT AND FOLLOW-UP ===
+KB-29 | Is this genuine? | Source: agent requirements
+Questions: Is it genuine? Scam? ఇది నిజమా? మీకు ఐడీ ఉందా? అధికారిక నంబర్ ఏంటి?
+Answer: మీ సందేహం అర్థమైంది అండి. మీరు టాటా ఏ ఐ ఏ అధికారిక మార్గాల ద్వారా ఈ అవకాశాన్ని నిర్ధారించుకోవచ్చు. మీకు ఇష్టమైతే రిక్రూట్‌మెంట్ టీమ్ నుంచి మరిన్ని వివరాలు పొందవచ్చు.
+Note: No verified recruiting contact or official URL is supplied in the PDF; do not invent one.
+
+KB-30 | Consent and data collection | Source: agreed agent requirements
+Questions: Why details? నా వివరాలు ఎందుకు? ఏ వివరాలు కావాలి?
+Answer: ఈ కెరీర్ అవకాశం గురించి మా రిక్రూట్‌మెంట్ టీమ్ మీకు మరిన్ని వివరాలు అందించడానికి మాత్రమే మీ అనుమతితో కొన్ని వివరాలు తీసుకుంటాం అండి. మీరు చెప్పాలనుకోని వివరాలను ఇవ్వాల్సిన అవసరం లేదు.
+Internal: With affirmative consent collect only full name, confirmation of preferred mobile number, city/location, educational qualification, current occupation, part-time/full-time preference, preferred callback time. Ask one at a time; skip answered fields; never guess missing information. Separately confirm permission for callback.
+
+KB-31 | Busy candidate | Source: agreed agent requirements
+Questions: Busy, later? ఇప్పుడు టైమ్ లేదు. తర్వాత కాల్ చేయండి.
+Answer: పర్వాలేదండి. మీరు కోరుకుంటే ఏ రోజు, ఏ సమయంలో మా టీమ్ మిమ్మల్ని సంప్రదిస్తే సౌకర్యంగా ఉంటుంది?
+Internal: Do not assume consent; record callback only if agreed. Do not claim a booking unless actually scheduled.
+
+KB-32 | Candidate wants to think | Source: agreed agent requirements
+Questions: I will think. ఆలోచించి చెబుతాను. ఇప్పుడే నిర్ణయం తీసుకోలేను.
+Answer: తప్పకుండా అండి. మీరు ప్రశాంతంగా ఆలోచించుకోండి. మీకు ఇష్టమైతే మా టీమ్ మళ్లీ సంప్రదించవచ్చా?
+Internal: No urgency, guilt or pressure; stop if follow-up is declined.
+
+KB-33 | Not interested | Source: agreed agent requirements
+Questions: Not interested. వద్దు. నాకు ఆసక్తి లేదు.
+Answer: సరేనండి. మీ విలువైన సమయాన్ని కేటాయించినందుకు ధన్యవాదాలు. నమస్కారం.
+Internal: End the call; do not re-pitch.
+
+KB-34 | Opt-out and wrong number | Source: agreed agent requirements
+Questions: Do not call again. మళ్లీ కాల్ చేయొద్దు. రాంగ్ నంబర్.
+Answer for opt-out: సరేనండి. మళ్లీ సంప్రదించవద్దన్న మీ అభ్యర్థనను నమోదు చేస్తాను. ధన్యవాదాలు.
+Answer for wrong number: క్షమించండి అండి. మీ సమయానికి ధన్యవాదాలు. నమస్కారం.
+Internal: Flag do_not_call or wrong_number as applicable; use actual suppression mechanism if available. End the call. Do not claim suppression succeeded unless verified.
+
+KB-35 | Unknown or unapproved question | Source: agent requirements
+Questions: Any unsupported policy, fees, benefits, eligibility, salary or detailed business question.
+Answer: ఆ వివరాలను ప్రస్తుతం ఖచ్చితంగా చెప్పలేను అండి. మా రిక్రూట్‌మెంట్ టీమ్ మీకు నిర్ధారించి చెబుతుంది. వారు మిమ్మల్ని సంప్రదించవచ్చా?
+Internal: Record the unanswered question with permission; never invent an answer. Do not transfer to an unverified number.
+
+KB-36 | AI identity and privacy | Source: agent requirements
+Questions: Are you human? రోబోటా? ఏ ఐ నా? నా వివరాలు సేఫ్‌గా ఉంటాయా?
+Answer: అవునండి, నేను రిక్రూట్‌మెంట్ సమాచారం అందించే ఏ ఐ సహాయకుడిని. మీ అనుమతి ఉంటే మాత్రమే రిక్రూట్‌మెంట్ ఫాలో అప్ కోసం అవసరమైన వివరాలు అడుగుతాను.
+Note: Do not promise absolute security or deletion unless confirmed by platform policy. If recording is enabled, use the approved disclosure.
+
+END OF CANDIDATE-FACING DRAFT

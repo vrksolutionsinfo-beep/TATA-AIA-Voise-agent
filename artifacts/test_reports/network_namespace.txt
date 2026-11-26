@@ -1,0 +1,8 @@
+lo               DOWN           00:00:00:00:00:00 <LOOPBACK> 
+/workspace/tata-aia-telugu-voice-agent/scripts/verify_offline.py:3: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+  import audioop
+/workspace/tata-aia-telugu-voice-agent/artifacts/test_reports/offline.json
+/workspace/tata-aia-telugu-voice-agent/scripts/verify_recruitment_kb.py:3: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+  import audioop
+/workspace/tata-aia-telugu-voice-agent/scripts/voice_journey.py:3: DeprecationWarning: 'audioop' is deprecated and slated for removal in Python 3.13
+  import audioop

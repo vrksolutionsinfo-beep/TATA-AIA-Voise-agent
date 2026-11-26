@@ -1,0 +1,15 @@
+{
+  "mode": "synthetic_engines",
+  "health": {
+    "status": "ok",
+    "active_session": false,
+    "models_ready": true
+  },
+  "warmup_seconds": 0.011,
+  "median_tts_cache_hit_ms": 0.2059,
+  "ws_intro_first_audio_ms": 27.78,
+  "ws_faq_turn_ms": 112.55,
+  "rss_mb": 57.2,
+  "cpu_percent": 73.4,
+  "available_ram_gb": 2.34
+}

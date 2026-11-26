@@ -1,0 +1,79 @@
+[
+  {
+    "sample": "greeting",
+    "seconds": 1.2804339130000244,
+    "duration": 19.874666666666666,
+    "rss_mb": 273.83808,
+    "clipped": 0
+  },
+  {
+    "sample": "overview",
+    "seconds": 0.5387791590001143,
+    "duration": 9.696666666666667,
+    "rss_mb": 284.278784,
+    "clipped": 0
+  },
+  {
+    "sample": "part_time",
+    "seconds": 0.9962052569999287,
+    "duration": 17.163333333333334,
+    "rss_mb": 297.484288,
+    "clipped": 0
+  },
+  {
+    "sample": "full_time",
+    "seconds": 0.8786898930000007,
+    "duration": 17.163333333333334,
+    "rss_mb": 299.196416,
+    "clipped": 0
+  },
+  {
+    "sample": "licensing",
+    "seconds": 0.778017360999911,
+    "duration": 15.99,
+    "rss_mb": 353.492992,
+    "clipped": 0
+  },
+  {
+    "sample": "training",
+    "seconds": 0.5899279850000312,
+    "duration": 12.107333333333333,
+    "rss_mb": 327.04512,
+    "clipped": 0
+  },
+  {
+    "sample": "name",
+    "seconds": 0.10857946300006915,
+    "duration": 1.888,
+    "rss_mb": 331.431936,
+    "clipped": 0
+  },
+  {
+    "sample": "number",
+    "seconds": 0.41100678999987394,
+    "duration": 7.083333333333333,
+    "rss_mb": 343.666688,
+    "clipped": 0
+  },
+  {
+    "sample": "objection",
+    "seconds": 0.8721756150000601,
+    "duration": 16.897333333333332,
+    "rss_mb": 353.931264,
+    "clipped": 0
+  },
+  {
+    "sample": "closing",
+    "seconds": 0.2531522419999419,
+    "duration": 3.3606666666666665,
+    "rss_mb": 353.93536,
+    "clipped": 0
+  },
+  {
+    "sample": "comparison_script",
+    "seconds": 2.454893987999867,
+    "duration": 43.74,
+    "rss_mb": 347.40224,
+    "clipped": 0
+  }
+]

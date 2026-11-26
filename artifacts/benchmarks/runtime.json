@@ -1,0 +1,28 @@
+{
+  "host": {
+    "system": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "architecture": "64bit",
+    "cores": 3,
+    "logical_cores": 3,
+    "ram_bytes": 10452459520,
+    "available_bytes": 9680506880,
+    "disk_free": 5365604352
+  },
+  "threads": [
+    {
+      "count": 1,
+      "tts_seconds": 0.24745775099995626,
+      "audio_seconds": 3.3926666666666665
+    },
+    {
+      "count": 2,
+      "tts_seconds": 0.24502472000006037,
+      "audio_seconds": 3.3926666666666665
+    }
+  ],
+  "device_audio_latency": "requires target headset",
+  "median_cached_audio_ready_ms": 0.2142380000123012,
+  "end_of_input_to_buffer_ready_seconds": 0.4083452940000143,
+  "rss_mb_with_both_engines": 517.656576
+}

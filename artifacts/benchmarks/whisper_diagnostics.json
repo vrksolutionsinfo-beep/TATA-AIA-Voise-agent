@@ -1,0 +1,50 @@
+[
+  {
+    "model": "base",
+    "sample": "name",
+    "segments": [
+      {
+        "text": " పపదరపసపపపపపపపపప",
+        "no_speech": 0.16882164776325226,
+        "average_log_probability": -0.8981082800662878
+      }
+    ],
+    "rejected": false
+  },
+  {
+    "model": "base",
+    "sample": "training",
+    "segments": [
+      {
+        "text": " じゃあ స wish dancing process display index. సాలు పేరేరెనె ాకె఺ౣకీ రెరేసూలు పేరేరేరేు డైరరు పేరేం. 有రే్రేలుగూడేకో భేరండ్ Boot. మేరేరు గు వ్రే statement Mail動物 來 సేరో కేరు లుణ్ర Lazar Create",
+        "no_speech": 0.09376834332942963,
+        "average_log_probability": -1.7332938503135333
+      }
+    ],
+    "rejected": true
+  },
+  {
+    "model": "tiny",
+    "sample": "name",
+    "segments": [
+      {
+        "text": "ми రఉకిషశౖపమితురిమాృ. పివివరిిి. నేయసవింమిి. నిిపిిమిపర నేణిివిి తెమకాంిిక. నెివికిి. లిిిిిిి. లిాాిిిిన. ిిిిిిి. ిాిిిత�",
+        "no_speech": 0.04363767057657242,
+        "average_log_probability": -1.2889891221788194
+      }
+    ],
+    "rejected": true
+  },
+  {
+    "model": "tiny",
+    "sample": "training",
+    "segments": [
+      {
+        "text": " తీల్ తీటి కంంావాధ fisherman� ఁి తీి సి లలి ల నారడి మవి నా సరాకి కది లా ఈంతిా ఏ ఘకిి. మిి రి సిలవి క లా విిల ంిి ిిా సి ిి ి ి ాి ిి ి ంిి�",
+        "no_speech": 0.011675063520669937,
+        "average_log_probability": -1.3598109775119358
+      }
+    ],
+    "rejected": true
+  }
+]

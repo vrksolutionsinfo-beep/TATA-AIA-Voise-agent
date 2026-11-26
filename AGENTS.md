@@ -1,0 +1,1 @@
+Run python -m pytest from this directory. Keep installation downloads in scripts. Runtime inference uses local paths only. Keep candidate-specific audio out of caches. Use synthetic data in tests. Real-world representation and candidate-facing claims require authorization.

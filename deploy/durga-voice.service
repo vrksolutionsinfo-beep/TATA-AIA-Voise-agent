@@ -1,0 +1,26 @@
+[Unit]
+Description=Durga Telugu AI Recruitment Voice Agent (FastAPI Headless Server)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=durga
+Group=durga
+WorkingDirectory=/opt/durga
+EnvironmentFile=/opt/durga/.env
+ExecStart=/opt/durga/.venv/bin/uvicorn server:app --host 127.0.0.1 --port 8000 --workers 1
+Restart=always
+RestartSec=5
+
+# Resource & Security Hardening (Oracle Cloud Ampere A1 2 OCPU / 12 GB RAM)
+MemoryMax=10G
+CPUQuota=200%
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/durga /opt/durga/cached_audio
+
+[Install]
+WantedBy=multi-user.target

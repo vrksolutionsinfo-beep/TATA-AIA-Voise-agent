@@ -1,0 +1,617 @@
+{
+  "metrics": {
+    "wer": 1.3146067415730338,
+    "cer": 1.0044722719141324,
+    "faq": [
+      1,
+      39
+    ],
+    "intent": [
+      3,
+      53
+    ],
+    "extraction": [
+      0,
+      13
+    ],
+    "load_seconds": 1.6308996579999757,
+    "median_stt_seconds": 0.5339324404999957,
+    "rss_mb": 386.17088
+  },
+  "rows": [
+    {
+      "kind": "KB-20",
+      "reference": "కమిషన్ ఎంత",
+      "heard": "カニシュンエンダ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.8698391489999722,
+      "noisy": false
+    },
+    {
+      "kind": "KB-22",
+      "reference": "కమిషన్ ఎప్పుడు వస్తుంది",
+      "heard": "õõõõõõõõõõõõõõõõõõõ",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.7072633180000025,
+      "noisy": false
+    },
+    {
+      "kind": "KB-20",
+      "reference": "కమీషన్ రేటు ఎంత ఉంటుంది",
+      "heard": "õ õ õ õ õ õ õ õ õ õ",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.5713782509999987,
+      "noisy": false
+    },
+    {
+      "kind": "KB-21",
+      "reference": "నెల జీతం ఎంత",
+      "heard": "ㄹㄹㄹㄹㄹㄹㄹㄹㄹ�",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.43865888699997413,
+      "noisy": true
+    },
+    {
+      "kind": "KB-21",
+      "reference": "ఫిక్స్‌డ్ శాలరీ ఉందా",
+      "heard": "FIX TO SALIRI WONDAO",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.429328068000018,
+      "noisy": false
+    },
+    {
+      "kind": "KB-14",
+      "reference": "ట్రైనింగ్ ఇస్తారా",
+      "heard": "礒 礒 礒 礒",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6462057280000408,
+      "noisy": false
+    },
+    {
+      "kind": "KB-14",
+      "reference": "శిక్షణ ఎన్ని రోజులు",
+      "heard": "6.0.0",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5021049470000207,
+      "noisy": false
+    },
+    {
+      "kind": "KB-13",
+      "reference": "లైసెన్స్ అవసరమా",
+      "heard": "",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.41921469800001887,
+      "noisy": false
+    },
+    {
+      "kind": "KB-09",
+      "reference": "ఐ ఆర్ డీ ఏ ఐ అంటే ఏమిటి",
+      "heard": "I thought B E I and A M E D.",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.3691273169999931,
+      "noisy": true
+    },
+    {
+      "kind": "KB-19",
+      "reference": "టార్గెట్ ఎంత",
+      "heard": "nda",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.36170076399997697,
+      "noisy": false
+    },
+    {
+      "kind": "KB-18",
+      "reference": "ప్రమోషన్ ఎలా వస్తుంది",
+      "heard": "Pramoshan Elavo's Sundi",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.41801126199999317,
+      "noisy": false
+    },
+    {
+      "kind": "KB-25",
+      "reference": "క్యాష్ రివార్డ్స్ ఇస్తారా",
+      "heard": "Geashley volts is thera",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.48616475599999376,
+      "noisy": false
+    },
+    {
+      "kind": "KB-15",
+      "reference": "అర్హతలు ఏంటి",
+      "heard": "アハッハル エンテ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.33526684199995316,
+      "noisy": false
+    },
+    {
+      "kind": "KB-15",
+      "reference": "డిగ్రీ తప్పనిసరా",
+      "heard": "ڈ� ڈ ڈ ڈ ڈ ڈ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7468574720000447,
+      "noisy": true
+    },
+    {
+      "kind": "KB-04",
+      "reference": "నేను ఉద్యోగం చేస్తున్నాను",
+      "heard": "年を ジョー 軍チェス 砍を",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5377961439999694,
+      "noisy": false
+    },
+    {
+      "kind": "KB-04",
+      "reference": "జాబ్ చేస్తూనే చేయవచ్చా",
+      "heard": "Job just to be nice",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.3586464480000018,
+      "noisy": false
+    },
+    {
+      "kind": "KB-05",
+      "reference": "టీమ్ లీడర్ పని ఏంటి",
+      "heard": "Team leader Pani in tea",
+      "reliable": false,
+      "correct": true,
+      "seconds": 0.6005260160000034,
+      "noisy": false
+    },
+    {
+      "kind": "KB-28",
+      "reference": "ఇంటి నుంచే పని చేయవచ్చా",
+      "heard": "Inte nenzhe paneceo cha",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.3860915879999993,
+      "noisy": false
+    },
+    {
+      "kind": "KB-17",
+      "reference": "డబ్బు కట్టాలా",
+      "heard": "ndabukattala",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.4285041200000137,
+      "noisy": true
+    },
+    {
+      "kind": "KB-16",
+      "reference": "నాకు ఇన్సూరెన్స్ అనుభవం లేదు",
+      "heard": "norco in students 安nu baum leidu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.39756881499999963,
+      "noisy": false
+    },
+    {
+      "kind": "KB-29",
+      "reference": "ఇది నిజమా",
+      "heard": "一定你怎么",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.38152747699996326,
+      "noisy": false
+    },
+    {
+      "kind": "KB-30",
+      "reference": "నా వివరాలు ఎందుకు",
+      "heard": "Navi varali yandaku",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7086160740000196,
+      "noisy": false
+    },
+    {
+      "kind": "KB-27",
+      "reference": "టీమ్ సపోర్ట్ ఉంటుందా",
+      "heard": "Pimsa Portun Tunda",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.494835538000018,
+      "noisy": false
+    },
+    {
+      "kind": "KB-11",
+      "reference": "ఎలా చేరాలి",
+      "heard": "エラ 水 曜礼",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.4631440400000315,
+      "noisy": true
+    },
+    {
+      "kind": "KB-11",
+      "reference": "జాయినింగ్ ప్రాసెస్ ఏంటి",
+      "heard": "杰寧 研究",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.522231875999978,
+      "noisy": false
+    },
+    {
+      "kind": "KB-01",
+      "reference": "మీరు ఎవరు",
+      "heard": "Meero yavaru",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.46893237000000454,
+      "noisy": false
+    },
+    {
+      "kind": "KB-36",
+      "reference": "మీరు మనిషా",
+      "heard": "Meero Manishar",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.32370814699999073,
+      "noisy": false
+    },
+    {
+      "kind": "KB-26",
+      "reference": "కస్టమర్లు ఎక్కడ దొరుకుతారు",
+      "heard": "カスタマルへ来た段々 来た段々 来た段",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5755253340000195,
+      "noisy": false
+    },
+    {
+      "kind": "KB-07",
+      "reference": "రోజుకు ఎన్ని గంటలు",
+      "heard": "nd nd nd nd nd nd nd nd nd nd",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.39688272799998003,
+      "noisy": true
+    },
+    {
+      "kind": "KB-24",
+      "reference": "ఫాస్ట్ ట్రాక్ ప్రమోషన్ అంటే ఏంటి",
+      "heard": "1.1 nd nd nd nd",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.4982006729999853,
+      "noisy": false
+    },
+    {
+      "kind": "KB-06",
+      "reference": "పీ టీ ఈ మోడల్ అంటే ఏంటి",
+      "heard": "BTE model MTE",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.3797968950000268,
+      "noisy": false
+    },
+    {
+      "kind": "KB-08",
+      "reference": "లైఫ్ ఇన్సూరెన్స్ అంటే ఏమిటి",
+      "heard": "nd nd nd nd nd nd nd nd nd nd",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.44132996299998695,
+      "noisy": false
+    },
+    {
+      "kind": "KB-10",
+      "reference": "ఏ ప్లాన్లు ఉన్నాయి",
+      "heard": "ㄹㄷㄷㄷㄷㄷㄷㄷㄷ�",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.47384258099998533,
+      "noisy": false
+    },
+    {
+      "kind": "KB-12",
+      "reference": "ఎన్ని రోజుల్లో జాయిన్ అవ్వచ్చు",
+      "heard": "ㄹㄹㄹㄹㄹㄹㄹㄹㄹ�",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.5157551409999996,
+      "noisy": true
+    },
+    {
+      "kind": "KB-23",
+      "reference": "మంత్లీ ఎడ్జ్ అంటే ఏమిటి",
+      "heard": "ndmd",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5607992889999878,
+      "noisy": false
+    },
+    {
+      "kind": "KB-03",
+      "reference": "ఎలాంటి అవకాశాలు ఉన్నాయి",
+      "heard": "いやなんて 阿вika サル オン 阿ي",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7985923389999812,
+      "noisy": false
+    },
+    {
+      "kind": "choice",
+      "reference": "చెప్పండి",
+      "heard": "車笨地",
+      "reliable": false,
+      "correct": true,
+      "seconds": 0.971522211999968,
+      "noisy": false
+    },
+    {
+      "kind": "choice",
+      "reference": "అవునండి",
+      "heard": "Aounandhi",
+      "reliable": false,
+      "correct": true,
+      "seconds": 1.1983842879999997,
+      "noisy": false
+    },
+    {
+      "kind": "consent_yes",
+      "reference": "తీసుకోవచ్చు",
+      "heard": "以过去",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.4530967900000178,
+      "noisy": true
+    },
+    {
+      "kind": "consent_yes",
+      "reference": "అంగీకరిస్తున్నాను",
+      "heard": "安地 гоrestonanu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.8456173480000189,
+      "noisy": false
+    },
+    {
+      "kind": "consent_no",
+      "reference": "వద్దు",
+      "heard": "Vaadu!",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.990933257999984,
+      "noisy": false
+    },
+    {
+      "kind": "consent_no",
+      "reference": "వద్దండి",
+      "heard": "Vaadhandi",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5598142090000238,
+      "noisy": false
+    },
+    {
+      "kind": "not_interested",
+      "reference": "నాకు ఆసక్తి లేదు",
+      "heard": "norko asa te leidu",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5300687370000219,
+      "noisy": false
+    },
+    {
+      "kind": "not_interested",
+      "reference": "నేను చేయను",
+      "heard": "妳們借妳們借妳們借妳們借妳們�",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.8669090429999642,
+      "noisy": true
+    },
+    {
+      "kind": "do_not_call",
+      "reference": "మళ్ళీ కాల్ చేయకండి",
+      "heard": "マリコールシェー カンデ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.0418730279999977,
+      "noisy": false
+    },
+    {
+      "kind": "do_not_call",
+      "reference": "మళ్లీ సంప్రదించకండి",
+      "heard": "マイリー サンプリティン社 カンディ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7648469810000051,
+      "noisy": false
+    },
+    {
+      "kind": "wrong_number",
+      "reference": "రాంగ్ నంబర్",
+      "heard": "RONG NUMBER",
+      "reliable": false,
+      "correct": false,
+      "seconds": 2.6308955640000704,
+      "noisy": false
+    },
+    {
+      "kind": "busy",
+      "reference": "ఇప్పుడు టైమ్ లేదు",
+      "heard": "e",
+      "reliable": true,
+      "correct": false,
+      "seconds": 2.635113191999949,
+      "noisy": false
+    },
+    {
+      "kind": "busy",
+      "reference": "తర్వాత కాల్ చేయండి",
+      "heard": "Ṭarivata kall chayandhi",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.5860340809999798,
+      "noisy": true
+    },
+    {
+      "kind": "thinking",
+      "reference": "ఆలోచించి చెబుతాను",
+      "heard": "アイレチンシーチェアブタヌ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.8601348760000747,
+      "noisy": false
+    },
+    {
+      "kind": "full_name",
+      "reference": "సునీత",
+      "heard": "Sunega",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7917088530000456,
+      "noisy": false
+    },
+    {
+      "kind": "full_name",
+      "reference": "రమ్య",
+      "heard": "Rambya",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.641254852999964,
+      "noisy": false
+    },
+    {
+      "kind": "full_name",
+      "reference": "శ్రీనివాస్",
+      "heard": "Srinivas",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5049407829999382,
+      "noisy": false
+    },
+    {
+      "kind": "city",
+      "reference": "హైదరాబాద్",
+      "heard": "Hi, Threbhaad!",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.968977590999998,
+      "noisy": true
+    },
+    {
+      "kind": "city",
+      "reference": "విశాఖపట్నం",
+      "heard": "Visa da padnam",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.6642503269999906,
+      "noisy": false
+    },
+    {
+      "kind": "city",
+      "reference": "వరంగల్",
+      "heard": "Varengal",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.46039387799999076,
+      "noisy": false
+    },
+    {
+      "kind": "city",
+      "reference": "గుంటూరు",
+      "heard": "ゴンテュール",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.44440294800006086,
+      "noisy": false
+    },
+    {
+      "kind": "educational_qualification",
+      "reference": "డిగ్రీ",
+      "heard": "ㄹㄹㄹ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.5804456220000702,
+      "noisy": false
+    },
+    {
+      "kind": "educational_qualification",
+      "reference": "ఇంటర్",
+      "heard": "In the...",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.7896253139999772,
+      "noisy": true
+    },
+    {
+      "kind": "current_occupation",
+      "reference": "ఉపాధ్యాయురాలిని",
+      "heard": "オパッジアイラリニ",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.49449015899995175,
+      "noisy": false
+    },
+    {
+      "kind": "preferred_callback_time",
+      "reference": "రేపు ఉదయం పది గంటలకు",
+      "heard": "れい프 オディンパディ カンタイル コー",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.24862973900008,
+      "noisy": false
+    },
+    {
+      "kind": "preferred_callback_time",
+      "reference": "రేపు సాయంత్రం ఆరు గంటలకు",
+      "heard": "替 替 替 替 替 替 �",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.4687185719999434,
+      "noisy": false
+    },
+    {
+      "kind": "mobile_number",
+      "reference": "తొమ్మిది ఎనిమిది ఏడు ఆరు ఐదు నాలుగు మూడు రెండు ఒకటి రెండు",
+      "heard": "Ṭhmi di enmi di Ṭhmi di Ṭhmi",
+      "reliable": false,
+      "correct": false,
+      "seconds": 1.1338957609999625,
+      "noisy": false
+    },
+    {
+      "kind": "KB-17",
+      "reference": "ఫీజు ఎంతండీ",
+      "heard": "",
+      "reliable": false,
+      "correct": false,
+      "seconds": 2.8370330709999507,
+      "noisy": true
+    },
+    {
+      "kind": "KB-07",
+      "reference": "రోజుకి ఎన్ని గంటలు చేయాలె",
+      "heard": "nd nd nd nd nd nd nd nd nd nd",
+      "reliable": true,
+      "correct": false,
+      "seconds": 0.474538994999989,
+      "noisy": false
+    },
+    {
+      "kind": "KB-28",
+      "reference": "ఇంటి కాడి నుంచి పని చేయొచ్చా",
+      "heard": "éntikadinumchi paniche yacha",
+      "reliable": false,
+      "correct": false,
+      "seconds": 0.928539500999932,
+      "noisy": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "source": "Google FLEURS te_in test split (CC BY 4.0); first eight WAV members in archive order",
+  "samples": [
+    {
+      "file": "10054709042905280078.wav",
+      "words": 20,
+      "chars": 130,
+      "word_errors": 15,
+      "char_errors": 95
+    },
+    {
+      "file": "10085601229183142282.wav",
+      "words": 10,
+      "chars": 75,
+      "word_errors": 5,
+      "char_errors": 23
+    },
+    {
+      "file": "10097262201978333927.wav",
+      "words": 17,
+      "chars": 123,
+      "word_errors": 6,
+      "char_errors": 33
+    },
+    {
+      "file": "10145424547032356574.wav",
+      "words": 8,
+      "chars": 76,
+      "word_errors": 5,
+      "char_errors": 15
+    },
+    {
+      "file": "10145868845413764406.wav",
+      "words": 14,
+      "chars": 124,
+      "word_errors": 5,
+      "char_errors": 22
+    },
+    {
+      "file": "1018616296093099687.wav",
+      "words": 12,
+      "chars": 91,
+      "word_errors": 12,
+      "char_errors": 91
+    },
+    {
+      "file": "10217994866191966871.wav",
+      "words": 9,
+      "chars": 64,
+      "word_errors": 2,
+      "char_errors": 6
+    },
+    {
+      "file": "10252770362041562600.wav",
+      "words": 25,
+      "chars": 194,
+      "word_errors": 25,
+      "char_errors": 194
+    }
+  ],
+  "wer": 0.6521739130434783,
+  "cer": 0.5461801596351197
+}

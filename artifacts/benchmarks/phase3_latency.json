@@ -1,0 +1,9 @@
+{
+  "startup_to_first_buffer_s": 1.6378961530000424,
+  "peak_sampled_rss_mb": 563.830784,
+  "process_cpu_percent": 61.37485871970697,
+  "last_signal_to_endpoint_ms": 807.0,
+  "endpoint_to_first_reply_buffer_ms": 818.2,
+  "endpoint_to_stt_done_ms": 458.1,
+  "onset_to_cancel_ms": 3.7
+}

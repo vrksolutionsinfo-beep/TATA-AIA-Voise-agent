@@ -1,0 +1,97 @@
+{
+  "synthetic": true,
+  "qualified_rows_matching_fixture": 1,
+  "turns": [
+    {
+      "before": "opening",
+      "utterance": "ఈ అవకాశం గురించి వివరాలు చెప్పండి",
+      "transcript": "ఈ అవకాశం గురించి వివరాలు చెప్పండి",
+      "after": "choice",
+      "expected": "choice"
+    },
+    {
+      "before": "choice",
+      "utterance": "ఆ రెండు అవకాశాల గురించి తెలుసుకోవాలి",
+      "transcript": "ఆ రెండూ అవకాశాల గురించి తెలుసుకోవాలి",
+      "after": "interest",
+      "expected": "interest"
+    },
+    {
+      "before": "interest",
+      "utterance": "అవును నాకు ఆసక్తి ఉంది",
+      "transcript": "అవును నాకు ఆసక్తి ఉంది",
+      "after": "consent",
+      "expected": "consent"
+    },
+    {
+      "before": "consent",
+      "utterance": "తీసుకోవచ్చు",
+      "transcript": "తీసుకోవచ్చు",
+      "after": "collect",
+      "expected": "collect"
+    },
+    {
+      "before": "collect",
+      "utterance": "నా పేరు సునీత",
+      "transcript": "నా పేరు సునీత",
+      "after": "collect",
+      "expected": "collect"
+    },
+    {
+      "before": "collect",
+      "utterance": "తొమ్మిది ఎనిమిది ఏడు ఆరు ఐదు నాలుగు మూడు రెండు ఒకటి రెండు",
+      "transcript": "తొమ్మిది ఎనిమిది ఏడు ఆరు అయిదు నాలుగు మూడు రెండు ఒకటి రెండు",
+      "after": "mobile_confirm",
+      "expected": "mobile_confirm"
+    },
+    {
+      "before": "mobile_confirm",
+      "utterance": "అంగీకరిస్తున్నాను",
+      "transcript": "అంగీకరిస్తున్నాను",
+      "after": "collect",
+      "expected": "collect"
+    },
+    {
+      "before": "collect",
+      "utterance": "హైదరాబాద్",
+      "transcript": "హైదరాబాద్",
+      "after": "collect",
+      "expected": "collect"
+    },
+    {
+      "before": "collect",
+      "utterance": "చెప్పడం ఇష్టం లేదు",
+      "transcript": "చెప్పడం ఇష్టం లేదు",
+      "after": "collect",
+      "expected": "collect"
+    },
+    {
+      "before": "collect",
+      "utterance": "చెప్పడం ఇష్టం లేదు",
+      "transcript": "చెప్పడం ఇష్టం లేదు",
+      "after": "collect",
+      "expected": "collect"
+    },
+    {
+      "before": "collect",
+      "utterance": "రేపు ఉదయం పది గంటలకు",
+      "transcript": "రేపు ఉదయం పది గంటలకు",
+      "after": "verify",
+      "expected": "verify"
+    },
+    {
+      "before": "verify",
+      "utterance": "అంగీకరిస్తున్నాను",
+      "transcript": "అంగీకరిస్తున్నాను",
+      "after": "callback",
+      "expected": "callback"
+    },
+    {
+      "before": "callback",
+      "utterance": "సంప్రదించవచ్చు",
+      "transcript": "సంప్రదించవచ్చు",
+      "after": "ended",
+      "expected": "ended"
+    }
+  ]
+}
